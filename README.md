@@ -51,3 +51,5 @@ The initial implementation of the analysis scripts in this repository was adapte
 
 https://github.com/akihirao/At_Reseq
 
+## License
+GPL (>= 2)
